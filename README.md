@@ -1,21 +1,23 @@
 # 💰 Expense Tracker
 
-A modern and user-friendly Expense Tracker web application built with **Python, Flask, SQLite, HTML, CSS, JavaScript, Bootstrap, and Chart.js**. This application helps users manage their finances by tracking income, expenses, savings, and budgets through an interactive dashboard.
+A modern and user-friendly Expense Tracker web application built using **Python, Flask, SQLite, HTML, CSS, JavaScript, Bootstrap 5, and Chart.js**.
+
+This application helps users manage their personal finances by tracking income, expenses, savings, and financial activities through an interactive dashboard.
 
 ---
 
 ## 📌 Features
 
-- 📊 Interactive Dashboard
-- 💰 Add Income
-- 💸 Add Expenses
-- 📈 Financial Analytics
-- 📅 Monthly Reports
-- 🔍 Search & Filter Transactions
-- 📝 Transaction History
-- 📱 Responsive Design
-- 🔐 User Authentication *(Coming Soon)*
-- 🌙 Dark Mode *(Coming Soon)*
+- 📊 **Interactive Dashboard** – View your financial overview.
+- 💰 **Income Management** – Add and manage income records.
+- 💸 **Expense Management** – Track daily expenses.
+- 📈 **Financial Analytics** – Visualize financial data using charts.
+- 📅 **Monthly Reports** – Monitor monthly income and expenses.
+- 🔍 **Search & Filter** – Easily find specific transactions.
+- 📝 **Transaction History** – View all recorded transactions.
+- 📱 **Responsive Design** – Access the application across different devices.
+- 🔐 **User Authentication** – Coming Soon.
+- 🌙 **Dark Mode** – Coming Soon.
 
 ---
 
@@ -34,7 +36,7 @@ A modern and user-friendly Expense Tracker web application built with **Python, 
 ### Database
 - SQLite
 
-### Charts
+### Data Visualization
 - Chart.js
 
 ### Version Control
@@ -47,9 +49,10 @@ A modern and user-friendly Expense Tracker web application built with **Python, 
 
 ```text
 Expense-Tracker/
-│── app.py
-│── requirements.txt
-│── README.md
+│
+├── app.py
+├── requirements.txt
+├── README.md
 │
 ├── static/
 │   ├── css/
@@ -57,58 +60,63 @@ Expense-Tracker/
 │   └── images/
 │
 ├── templates/
-│   ├── index.html
+│   └── index.html
 │
 ├── database/
 │
-└── venv/
+└── assests/
+    └── image.png
 ```
 
 ---
 
-## 🚀 Installation
+## 🚀 Installation & Setup
 
-### Clone the repository
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+git clone https://github.com/shreeyasapate/expense-tracker.git
 ```
 
-### Go to the project folder
+### 2. Navigate to the Project Directory
 
 ```bash
 cd expense-tracker
 ```
 
-### Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### Activate the virtual environment
+### 4. Activate the Virtual Environment
 
-Windows
+**Windows:**
 
 ```bash
 venv\Scripts\activate
 ```
 
-### Install dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the application
+### 6. Run the Application
 
 ```bash
 python app.py
 ```
 
-Open your browser and visit:
+### 7. Open in Browser
 
-```
+Visit the following URL:
+
+```text
 http://127.0.0.1:5000
 ```
 
@@ -116,20 +124,22 @@ http://127.0.0.1:5000
 
 ## 📸 Screenshots
 
-> Screenshots will be added after completing the project.
+### Expense Tracker Dashboard
+
+![Expense Tracker Screenshot](assests/image.png)
 
 ---
 
 ## 🎯 Future Enhancements
 
-- User Login & Registration
-- Budget Planning
-- Export Reports (PDF/Excel)
-- Receipt Upload
-- Email Notifications
-- Dark Mode
-- Multiple Currency Support
-- Financial Goal Tracking
+- 🔐 User Login & Registration
+- 💰 Budget Planning and Management
+- 📄 Export Reports in PDF and Excel
+- 🧾 Receipt Upload Functionality
+- 📧 Email Notifications
+- 🌙 Dark Mode Support
+- 💱 Multiple Currency Support
+- 🎯 Financial Goal Tracking
 
 ---
 
@@ -137,12 +147,8 @@ http://127.0.0.1:5000
 
 **Shreeya Sapate**
 
-GitHub: https://github.com/YOUR_USERNAME
-
-LinkedIn: Add your LinkedIn profile here
+- GitHub: [shreeyasapate](https://github.com/shreeyasapate)
+- LinkedIn: (https://github.com/shreeyasapate/expense-tracker)
 
 ---
 
-## ⭐ If you like this project
-
-Please consider giving it a ⭐ on GitHub!
